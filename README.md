@@ -1,39 +1,59 @@
-# Supervised-Machine-Learning---Breast-Cancer-Prediction
+# LOGISTIC REGRESSION
 
-## Project Overview
-This project uses supervised machine learning algorithms to classify breast cancer tumors as Benign or Malignant.
+## Overview
+
+This project implements a Logistic Regression model to classify breast cancer tumors as Benign (B) or Malignant (M) using the Breast Cancer Wisconsin Dataset. The goal is to assist in early cancer detection through predictive analytics and supervised machine learning. The project includes data preprocessing, exploratory data analysis (EDA), feature scaling, model training, evaluation, and a Gradio-based prediction interface.
 
 ## Dataset
-Breast Cancer Wisconsin Dataset
 
-## Models Implemented
-Logistic Regression
-Decision Tree
-Random Forest
-Linear Regression
+The dataset contains 569 patient records and 30 diagnostic features related to cell nuclei characteristics computed from breast mass images. The target variable is:
 
-## Results
-Model	Accuracy
-Logistic Regression	97.37%
-Decision Tree	100% (Training)
-Random Forest	100% (Training)
-Linear Regression	77.90%
-## Workflow
+0 → Benign
+1 → Malignant
 
-Data Cleaning
-Exploratory Data Analysis
-Label Encoding
-Feature Scaling
-Train-Test Split
-Model Training
-Model Evaluation
-Gradio Deployment
+After preprocessing, the dataset contains 30 predictive features and 1 target variable.
 
-## Technologies
+## Project Workflow
+
+1.Data Cleaning and Preprocessing
+2.Handling Missing Values
+3.Label Encoding of Diagnosis Labels
+4.Exploratory Data Analysis (EDA)
+5.Feature Scaling using StandardScaler
+6.Train-Test Split (80:20)
+7.Logistic Regression Model Training
+8.Model Evaluation
+9.Breast Cancer Prediction using Gradio Interface
+
+## Exploratory Data Analysis
+
+The project includes correlation analysis and visualizations to understand relationships among tumor features and their impact on diagnosis.
+
+Model Performance
+Logistic Regression Results
+Metric	Value
+Training Accuracy	98.68%
+Testing Accuracy	97.37%
+Precision	97%-98%
+Recall	95%-99%
+F1-Score	96%-98%
+
+The model achieved strong predictive performance on unseen test data, demonstrating excellent generalization capability.
+
+## Confusion Matrix
+
+
+[[70 1]
+[ 2 41]]
+
+This indicates that the model correctly classified the majority of benign and malignant cases with very few misclassifications.
+
+## Technologies Used
+
 Python
 Pandas
 NumPy
 Scikit-Learn
-Seaborn
 Matplotlib
+Seaborn
 Gradio
