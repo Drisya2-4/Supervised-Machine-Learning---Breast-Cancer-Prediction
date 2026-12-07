@@ -7,10 +7,10 @@ This project uses supervised machine learning algorithms to classify breast canc
 Breast Cancer Wisconsin Dataset
 
 ## Models Implemented
-Logistic Regression
-Decision Tree
-Random Forest
-Linear Regression
+1.Logistic Regression
+2.Decision Tree
+3.Random Forest
+4.Linear Regression
 
 ## Results
 Model	Accuracy
