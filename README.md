@@ -1,39 +1,47 @@
-# Supervised-Machine-Learning---Breast-Cancer-Prediction
+# Decision Tree Classifier
 
-## Project Overview
-This project uses supervised machine learning algorithms to classify breast cancer tumors as Benign or Malignant.
+## Overview
+
+This project implements a Decision Tree Classifier to predict whether a breast tumor is Benign or Malignant using the Breast Cancer Wisconsin Dataset. The model learns decision rules from diagnostic features and classifies tumors based on those learned patterns.
 
 ## Dataset
-Breast Cancer Wisconsin Dataset
 
-## Models Implemented
-1.Logistic Regression
-2.Decision Tree
-3.Random Forest
-4.Linear Regression
+The dataset contains breast cancer diagnostic measurements extracted from digitized images of fine needle aspirates (FNA) of breast masses. After preprocessing, the model uses 30 numerical features to predict the diagnosis outcome.
 
-## Results
-Model	Accuracy
-Logistic Regression	97.37%
-Decision Tree	100% (Training)
-Random Forest	100% (Training)
-Linear Regression	77.90%
-## Workflow
+## Project Workflow
 
 Data Cleaning
-Exploratory Data Analysis
+Missing Value Handling
 Label Encoding
+Exploratory Data Analysis (EDA)
 Feature Scaling
 Train-Test Split
-Model Training
-Model Evaluation
-Gradio Deployment
+Decision Tree Model Training
+Performance Evaluation
+Interactive Prediction using Gradio
 
-## Technologies
+## Model Performance
+
+Metric	Value
+Training Accuracy	100%
+
+The Decision Tree classifier achieved 100% training accuracy, indicating that the model successfully learned the training dataset patterns.
+
+## Features
+
+Supervised Machine Learning Classification
+Decision Tree Algorithm
+Data Visualization and Correlation Analysis
+Feature Scaling with StandardScaler
+Interactive Gradio Web Interface
+Breast Cancer Diagnosis Prediction
+
+## Technologies Used
+
 Python
 Pandas
 NumPy
 Scikit-Learn
-Seaborn
 Matplotlib
+Seaborn
 Gradio
